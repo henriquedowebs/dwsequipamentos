@@ -290,3 +290,17 @@ footer{background:var(--green-deep);color:white;padding:56px var(--page-inset) 9
  .hero-feature--valves img{height:auto}
 }
 @media(prefers-reduced-motion:reduce){.motion-ready .hero-showcase{animation:none}}
+
+/* Marcas: logos originais em uma faixa entre a abertura e o catálogo. */
+.brands{display:grid;grid-template-columns:280px minmax(0,1fr);align-items:center;gap:48px;background:#fff;padding-top:40px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.brands .eyebrow{margin-bottom:10px}
+.brands h2{font-size:26px;line-height:1.2;letter-spacing:-.6px}
+.brands-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;list-style:none;margin:0;padding:0;gap:24px}
+.brands-list li{min-width:0;min-height:100px;display:flex;align-items:center;justify-content:center;padding:12px 20px}
+.brands-list li+li{border-left:1px solid var(--line)}
+.brands-list img{width:100%;max-width:176px;height:70px;object-fit:contain}
+.brands-list .brand-mgn img{max-width:136px}
+.brands-list .brand-jowei img{max-width:160px}
+@media(max-width:1100px){.brands{grid-template-columns:240px minmax(0,1fr);gap:24px}.brands-list{gap:12px}.brands-list li{padding:12px}}
+@media(max-width:760px){.brands{grid-template-columns:1fr;gap:24px;padding-top:32px;padding-bottom:32px;text-align:center}.brands h2{font-size:24px}.brands h2 br{display:none}.brands-list{gap:8px}.brands-list li{min-height:76px;padding:8px 12px}.brands-list img{height:56px}.brands-list .brand-mgn img{max-width:108px}}
+@media(max-width:370px){.brands-list{gap:0}.brands-list li{padding:8px}.brands-list img{height:48px}}
