@@ -4,6 +4,9 @@
 !/index.html
 !/styles.css
 !/app.js
+!/.htaccess
+!/robots.txt
+!/sitemap.xml
 !/assets/
 !/Catalagos/
 **/.DS_Store

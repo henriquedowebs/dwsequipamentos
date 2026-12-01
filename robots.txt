@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /site-old/
+
+Sitemap: https://dwsequipamentos.com.br/sitemap.xml

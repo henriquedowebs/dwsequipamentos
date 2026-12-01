@@ -291,6 +291,9 @@ footer{background:var(--green-deep);color:white;padding:56px var(--page-inset) 9
 }
 @media(prefers-reduced-motion:reduce){.motion-ready .hero-showcase{animation:none}}
 
+/* Preserve image proportions when intrinsic dimensions meet responsive widths. */
+img{height:auto}
+
 /* Marcas: logos originais em uma faixa entre a abertura e o catálogo. */
 .brands{display:grid;grid-template-columns:280px minmax(0,1fr);align-items:center;gap:48px;background:#fff;padding-top:40px;padding-bottom:40px;border-bottom:1px solid var(--line)}
 .brands .eyebrow{margin-bottom:10px}
